@@ -1,0 +1,6 @@
+{
+  "name": "STREET RACER",
+  "description": "Free 3D car racing game for Android and desktop featuring realistic cars, city, mountain, and desert tracks, day and night racing, dual camera views, manual or automatic gears, and racing missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
